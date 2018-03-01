@@ -78,15 +78,11 @@ Once you added this properties file, we still need to tell maven to include it i
 
 After building, make sure the properties file is included in the build.
 
-## Set up Robocode!
-Open the Robocode program. Got to ```Options``` > ```Preferences``` > ```Development Options```. On this screen click ```Add``` and navigate to the target folder created by Maven or your IDE.
+To reiterate:  
 
-## Bringing it all in
-Start a new battle and your robot should be there! If it isn't, tough luck, I don't know how to resolve your issue...
+### Complete Code Samples
 
-## Complete Code Samples
-
-### pom.xml
+#### pom.xml
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -119,7 +115,7 @@ Start a new battle and your robot should be there! If it isn't, tough luck, I do
 </project>
 ```
 
-### Robot
+#### Robot
 ```java
 package net.mymilkedeek.robocopter;
 
@@ -139,7 +135,7 @@ public class Robocopter extends Robot {
 }
 ```
 
-### properties
+#### properties
 ```properties
 #Robocode Robot
 #Tue Feb 20 19:48:15 CET 2018
@@ -152,3 +148,12 @@ robot.author.name=Michael
 robot.codesize=58
 robot.classname=Robocopter
 ```
+
+Everything looks good and maven built it correctly? Good!
+
+## Set up Robocode!
+Open the Robocode program. Got to ```Options``` > ```Preferences``` > ```Development Options```. On this screen click ```Add``` and navigate to the target folder created by Maven or your IDE.
+
+## Bringing it all in
+Start a new battle and your robot should be there! If it isn't, tough luck, I don't know how to resolve your issue...
+
