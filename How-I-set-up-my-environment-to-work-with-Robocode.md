@@ -12,7 +12,7 @@ Download the [sources](https://sourceforge.net/projects/robocode/files/).
 In the root folder, where the ```pom.xml``` is situated, run the following command:  
 ```mvn clean install```
 
-Then, after a successful build! Add the dependency to your project's ```pom.xml```:  
+Then, after a successful build, add the dependency to your project's ```pom.xml```:  
 ```xml
 <dependencies>
     <dependency>
