@@ -44,9 +44,9 @@ public class Robocopter extends Robot {
 }
 ```
 
-Let maven build this project. You should have a target folder somewhere.
+Let maven build this project. You should have a target folder somewhere. Good!
 
-We're not done yet! We need to add a properties file to our Robot to add metadata for Robocode to use. I added mine in the ```src/main/resources``` directory. The content should be structured like:  
+However, we're not done yet! We need to add a properties file to our Robot to add metadata for Robocode to use. I added mine in the ```src/main/resources``` directory. The content should be structured like:  
 
 ```properties
 #Robocode Robot
@@ -60,6 +60,23 @@ robot.author.name=Michael
 robot.codesize=58
 robot.classname=Robocopter
 ```
+
+Once you added this properties file, we still need to tell maven to include it in the build:  
+
+```xml
+<build>
+    <resources>
+        <resource>
+            <directory>src/main/resources</directory>
+            <includes>
+                <include>**/*.properties</include>
+            </includes>
+        </resource>
+    </resources>
+</build>
+```
+
+After building, make sure the properties file is included in the build.
 
 ## Set up Robocode!
 Open the Robocode program. Got to ```Options``` > ```Preferences``` > ```Development Options```. On this screen click ```Add``` and navigate to the target folder created by Maven or your IDE.
